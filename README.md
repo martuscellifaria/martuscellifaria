@@ -16,6 +16,7 @@ I have been tinkering with NixOS lately.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 ## Open Source Contributions
 
@@ -26,6 +27,8 @@ I have been tinkering with NixOS lately.
 - **[ahoicpp.nvim](https://github.com/martuscellifaria/ahoicpp.nvim)** — A C++ project scaffolding plugin for neovim.
 
 - **[AhoiPlank](https://github.com/martuscellifaria/ahoiplank)** — A customizable multi mode launcher for Wayland that looks good out of the box. Written in C++ and Qt 6.
+
+- **[AhoiPrank](https://github.com/martuscellifaria/ahoiprank)** — AhoiPrank is AhoiPlank in Rust for the love of the game.
 
 ## Tools
 
