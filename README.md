@@ -28,7 +28,7 @@ I have been tinkering with NixOS lately.
 
 - **[AhoiPlank](https://github.com/martuscellifaria/ahoiplank)** — A customizable multi mode launcher for Wayland that looks good out of the box. Written in C++ and Qt 6.
 
-- **[AhoiPrank](https://github.com/martuscellifaria/ahoiprank)** — AhoiPrank is AhoiPlank in Rust for the love of the game.
+- **[Canaveral](https://github.com/martuscellifaria/canaveral)** — Canaveral is almost AhoiPlank in Rust for the love of the game.
 
 ## Tools
 
